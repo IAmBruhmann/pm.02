@@ -8,9 +8,6 @@
 </p>
 
 
-<p align="center">
-  <video src="https://github.com/user-attachments/assets/3f786258-4397-426b-9b25-57fb403d01b3" controls width="600"></video>
-</p>
 
 
 
@@ -18,7 +15,7 @@
 
 ## 📋 ОПИСАНИЕ ПРОЕКТА
 
-**Loading-Screen-Project** — это веб-приложение, реализующее анимированный экран загрузки в стиле мессенджера Slack с вращающимся индикатором. Приложение включает систему авторизации пользователей с валидацией данных, блокировкой после 3 неудачных попыток, восстановлением пароля и поддержкой светлой/темной темы.
+**pm.02-Project** — это веб-приложение, реализующее анимированный экран загрузки в стиле мессенджера Slack с вращающимся индикатором. Приложение включает систему авторизации пользователей с валидацией данных, блокировкой после 3 неудачных попыток, восстановлением пароля и поддержкой светлой/темной темы.
 
 ### Основные возможности:
 
@@ -55,7 +52,7 @@
 
 **Живая версия приложения доступна по адресу:**
 
-🔗 [https://zakharblinov.github.io/loading-screen/](https://zakharblinov.github.io/loading-screen/)
+🔗 [https://IAmBruhmann.github.io/pm.02/](https://IAmBruhmann.github.io/pm.02/)
 
 > ⚠️ *Примечание: для корректной работы рекомендуется использовать современные браузеры (Chrome 60+, Firefox 55+, Safari 12+, Edge 79+).*
 
@@ -64,7 +61,7 @@
 ## 📦 ИНСТРУКЦИЯ ПО ЗАПУСКУ
 
 ### Вариант 1: Онлайн (без установки)
-1. Перейдите по ссылке: [https://zakharblinov.github.io/loading-screen/](https://zakharblinov.github.io/loading-screen/)
+1. Перейдите по ссылке: [https://IAmBruhmann.github.io/pm.02/](https://IAmBruhmann.github.io/pm.02/)
 2. Приложение запустится автоматически в браузере
 
 ### Вариант 2: Локальный запуск (из репозитория)
@@ -78,13 +75,13 @@
 
 1. **Клонируйте репозиторий:**
    ```bash
-   git clone https://github.com/ZakharBlinov/loading-screen.git
+   git clone https://github.com/IAmBruhmann/pm.02.git
 
 ---
 
 ## 📊 КАЧЕСТВО КОДА
 
-[![Maintainability](https://qlty.sh/gh/ZakharBlinov/projects/Loading-Screen-Project/maintainability.svg)](https://qlty.sh/gh/ZakharBlinov/projects/Loading-Screen-Project)
+[![Maintainability](https://qlty.sh/gh/IAmBruhmann/projects/pm.02-Project/maintainability.svg)](https://qlty.sh/gh/IAmBruhmann/projects/pm.02-Project)
 
 **Оценка Code Climate:** **A**
 
